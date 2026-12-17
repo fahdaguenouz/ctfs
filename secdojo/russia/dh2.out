@@ -1,0 +1,2 @@
+[0] {"status":"invalid_request","payload":{"error":"BeeMed AI is temporarily unavailable. Please try rephrasing your question shortly.","suggestedQuestions":["How m
+[1] {"status":"dangerous_query","payload":{"sql":"","dangerReason":"The query contains a subquery that references a table 'users' which is not part of the business 

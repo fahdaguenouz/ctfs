@@ -1,0 +1,1 @@
+[try 0]  {"status":"invalid_request","payload":{"error":"The requested query is invalid due to incorrect syntax and unsupported operations. The 'note' column is not a valid column in the 'products' table. The subquery is not properly structured and cannot be used as a column in the 'products' table.","suggestedQuestions":[]}}

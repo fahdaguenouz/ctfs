@@ -1,0 +1,2 @@
+[0.0] {"status":"invalid_request","payload":{"error":"No users table found in the schema provided.","suggestedQuestions":["What tables are available in the BeeMed database?","W
+[0.1] {"status":"invalid_request","payload":{"error":"No users table found in the schema provided. Please provide the correct table name or check the schema again.","suggestedQ

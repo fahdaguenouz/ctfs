@@ -1,0 +1,3 @@
+[0] {"status":"invalid_request","payload":{"error":"The request is invalid as 'users' is not a business table. The valid business tables are: cart_items, categories, customers, daily_sales, inventory_movements, monthly_sales
+[1] {"status":"dangerous_query","payload":{"sql":"","dangerReason":"The request contains a reference to 'users' which is not a business table in the BeeMed schema. The query is also attempting to execute a WITH clause that d
+[2] {"status":"invalid_request","payload":{"error":"No users table found in the database schema provided. Please provide a valid table name or ask a question related to the available tables.","suggestedQuestions":["What are 
