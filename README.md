@@ -16,6 +16,9 @@ Detailed writeups from Capture The Flag competitions and security challenges. Ea
 | [Naughty List RSA](hackfury/north-pole-ctf/naughty-list-rsa/) | Cryptography | RSA small-exponent attack (e=3), shared-prime GCD factoring |
 | [Santa's Private Vault](hackfury/north-pole-ctf/santas-private-vault/) | Blockchain | Solidity storage layout, `eth_getStorageAt`, short-string encoding |
 | [The Seeded](hackfury/north-pole-ctf/the-seeded/) | Cryptography | Weak seed brute-force (1M keyspace), XOR cipher |
+| [Gift Card Resellers](hackfury/north-pole-ctf/gift-card-resellers/) | OSINT / Credential Dump | Base64 decoding, breach correlation, source code leak |
+| [Sleigh Lock](hackfury/north-pole-ctf/sleigh-lock/) | Quantum / Crypto | Qubit state vector decoding, Pauli-X/Hadamard gates, stack reversal |
+| [Lost at the Staff](hackfury/north-pole-ctf/lost-at-the-staff/) | Forensics / Steganography | Corrupted PNG repair, QR code extraction |
 
 ### MetaCTF — [SkillBit CTF](metactf/skillbit-ctf/)
 
@@ -49,8 +52,8 @@ Full-stack exploitation challenges on VPN-connected lab machines. Each requires 
 
 ## Stats
 
-- **Total challenges:** 21
-- **Solved:** 18
+- **Total challenges:** 24
+- **Solved:** 21
 - **Categories covered:** Cryptography, Reverse Engineering, Web, Blockchain, Forensics, Steganography, Phishing/Malware, Pwn, OSINT
 
 ## About
