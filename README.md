@@ -20,6 +20,7 @@ Detailed writeups from Capture The Flag competitions and security challenges. Ea
 | [Sleigh Lock](hackfury/north-pole-ctf/sleigh-lock/) | Quantum / Crypto | Qubit state vector decoding, Pauli-X/Hadamard gates, stack reversal |
 | [Lost at the Staff](hackfury/north-pole-ctf/lost-at-the-staff/) | Forensics / Steganography | Corrupted PNG repair, QR code extraction |
 | [Parcel Track](hackfury/north-pole-ctf/parcel-track/) | Android Malware Analysis | Base64 C2 recovery, XOR key decryption, SMS trojan reverse engineering |
+| [Workshop → Foundry → Citadel](hackfury/north-pole-ctf/workshop-foundry-citadel/) | Crypto / Pivoting | ECDSA nonce reuse, multi-host SSH pivot, AES vault (Q1 solved, Q2 incomplete) |
 
 ### MetaCTF — [SkillBit CTF](metactf/skillbit-ctf/)
 
@@ -53,8 +54,8 @@ Full-stack exploitation challenges on VPN-connected lab machines. Each requires 
 
 ## Stats
 
-- **Total challenges:** 25
-- **Solved:** 22
+- **Total challenges:** 26
+- **Solved:** 22 (+ 1 partial)
 - **Categories covered:** Cryptography, Reverse Engineering, Web, Blockchain, Forensics, Steganography, Phishing/Malware, Pwn, OSINT
 
 ## About
