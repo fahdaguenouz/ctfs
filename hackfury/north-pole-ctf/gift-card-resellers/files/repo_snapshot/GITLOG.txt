@@ -1,5 +1,0 @@
-commit a1f by kris_k 2026-11-20  init cardcheck
-commit b2e by kris_k 2026-11-22  add config
-commit c3d by kris_k 2026-11-28  move recovery token out of config
-commit d4c by kris_k 2026-12-01  update api host
-note: config.json.bak still in tree from before the token move
