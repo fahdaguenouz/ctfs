@@ -22,6 +22,7 @@ Detailed writeups from Capture The Flag competitions and security challenges. Ea
 | [Parcel Track](hackfury/north-pole-ctf/parcel-track/) | Android Malware Analysis | Base64 C2 recovery, XOR key decryption, SMS trojan reverse engineering |
 | [Label Printer](hackfury/north-pole-ctf/label-printer/) | Pwn | Format string canary leak, stack buffer overflow, ret2calibration |
 | [Sleigh License](hackfury/north-pole-ctf/sleigh-license/) | Reverse Engineering | Stripped Go binary, pclntab recovery, ROL/XOR keygen reversal |
+| [Store Jingle](hackfury/north-pole-ctf/store-jingle/) | Steganography / Audio | Spectrogram text recovery, LSB extraction, XOR key decryption |
 | [Workshop → Foundry → Citadel](hackfury/north-pole-ctf/workshop-foundry-citadel/) | Crypto / Pivoting | ECDSA nonce reuse, multi-host SSH pivot, AES vault (Q1 solved, Q2 incomplete) |
 
 ### MetaCTF — [SkillBit CTF](metactf/skillbit-ctf/)
@@ -56,8 +57,8 @@ Full-stack exploitation challenges on VPN-connected lab machines. Each requires 
 
 ## Stats
 
-- **Total challenges:** 28
-- **Solved:** 24 (+ 1 partial)
+- **Total challenges:** 29
+- **Solved:** 25 (+ 1 partial)
 - **Categories covered:** Cryptography, Reverse Engineering, Web, Blockchain, Forensics, Steganography, Phishing/Malware, Pwn, OSINT
 
 ## About
