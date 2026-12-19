@@ -19,6 +19,7 @@ Detailed writeups from Capture The Flag competitions and security challenges. Ea
 | [Gift Card Resellers](hackfury/north-pole-ctf/gift-card-resellers/) | OSINT / Credential Dump | Base64 decoding, breach correlation, source code leak |
 | [Sleigh Lock](hackfury/north-pole-ctf/sleigh-lock/) | Quantum / Crypto | Qubit state vector decoding, Pauli-X/Hadamard gates, stack reversal |
 | [Lost at the Staff](hackfury/north-pole-ctf/lost-at-the-staff/) | Forensics / Steganography | Corrupted PNG repair, QR code extraction |
+| [Parcel Track](hackfury/north-pole-ctf/parcel-track/) | Android Malware Analysis | Base64 C2 recovery, XOR key decryption, SMS trojan reverse engineering |
 
 ### MetaCTF — [SkillBit CTF](metactf/skillbit-ctf/)
 
@@ -52,8 +53,8 @@ Full-stack exploitation challenges on VPN-connected lab machines. Each requires 
 
 ## Stats
 
-- **Total challenges:** 24
-- **Solved:** 21
+- **Total challenges:** 25
+- **Solved:** 22
 - **Categories covered:** Cryptography, Reverse Engineering, Web, Blockchain, Forensics, Steganography, Phishing/Malware, Pwn, OSINT
 
 ## About

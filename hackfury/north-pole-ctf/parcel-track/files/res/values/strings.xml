@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ParcelTrack</string>
+    <string name="track_hint">Enter your tracking number</string>
+    <string name="notif_title">Your parcel is on the way</string>
+    <string name="sms_spread">ParcelTrack: a parcel is waiting for you. Track it here: http://parcel-status.example/t</string>
+    <string name="sms_optout">Reply STOP to opt out</string>
+    <string name="err_network">Could not reach the tracking server</string>
+    <string name="premium_code">81234</string>
+    <string name="tos_url">http://parcel-status.example/tos</string>
+    <string name="support_email">help@parcel-status.example</string>
+</resources>
