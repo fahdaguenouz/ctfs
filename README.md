@@ -49,6 +49,14 @@ Full-stack exploitation challenges on VPN-connected lab machines. Each requires 
 | [China](secdojo/hackshield-hackathon/china/) | LaBelle | User flag | Forgejo + Renovate postUpgradeTasks command injection |
 | [Australia](secdojo/hackshield-hackathon/australia/) | ShopNest | Unsolved | XSS confirmed, admin escalation not achieved |
 
+### PwnArena — [Operation: Wrecking Ball](pwnarena/wrecking-ball/)
+
+24h ransomware infra takedown operation (25 Dec 2026, 21:00 GMT).
+
+| Challenge | Category | Techniques |
+|---|---|---|
+| *In progress* | | |
+
 ### Intigriti
 
 | Challenge | Category | Status |
